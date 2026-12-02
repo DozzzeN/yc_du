@@ -2,7 +2,7 @@
 title: "Course Tutor: Cryptography and Network Security"
 collection: teaching
 type: "Undergraduate Tutoring"
-permalink: /teaching/2018-tutoring
+permalink: /teaching/2018-tutoring-cryptography-network-security
 venue: "UESTC"
 date: 2018-03-01
 location: "Chengdu, China"
