@@ -2,7 +2,7 @@
 title: "Teaching Assistant: Security Protocols and Standards"
 collection: teaching
 type: "Graduate Course"
-permalink: /teaching/2020-spring-teaching
+permalink: /teaching/2020-spring-teaching-security-protocols-standards
 venue: "UESTC, School of Cybersecurity"
 date: 2020-02-01
 location: "Chengdu, China"
